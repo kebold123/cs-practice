@@ -1,0 +1,25 @@
+import numpy as np
+
+
+def make_hours() -> list[int]:
+    """Возвращает вектор часов: от 0 до 21 с шагом 3."""
+    hours = np.arange(0, 22, 3)
+    return hours.tolist()
+
+
+def vector_report(values: list[float]) -> dict:
+    """Возвращает третий, последний, средний срез,
+    каждый второй и развёрнутый вектор."""
+    arr = np.asarray(values, dtype=float)
+
+    return {
+        "third": arr[2],
+        "last": arr[-1],
+        "middle": arr[2:6].tolist(),
+        "every_second": arr[::2].tolist(),
+        "reversed": arr[::-1].tolist(),
+    }
+
+
+print(make_hours())
+print(vector_report([0, 3, 6, 9, 12, 15, 18, 21]))
