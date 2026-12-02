@@ -42,8 +42,17 @@ def cap_above(values: list[float], limit: float) -> list[float]:
     return arr.tolist()
 
 
+def celsius_to_fahrenheit(values: list[float]) -> list[float]:
+    """Переводит весь вектор температур из Цельсия в Фаренгейт без цикла."""
+    arr = np.asarray(values, dtype=float)
+
+    fahrenheit = arr * 9 / 5 + 32   # сразу над всем массивом
+
+    return fahrenheit.tolist()
+
 
 print(make_hours())
 print(vector_report([0, 3, 6, 9, 12, 15, 18, 21]))
 print(change_vector([0, 3, 6, 9, 12, 15, 18, 21]))
 print(cap_above([12, 27, 19, 30, 22, 31], 25))
+print(celsius_to_fahrenheit([0, 20, -40]))
