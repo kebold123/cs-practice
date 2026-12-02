@@ -24,7 +24,28 @@ def replace_rectangle(matrix: list[list[float]],
     return arr.tolist()
 
 
+def matrix_vector_product(matrix: list[list[float]],
+                          vector: list[float]) -> list[float]:
+    """Умножает матрицу на вектор через оператор @."""
+    return (np.asarray(matrix) @ np.asarray(vector)).tolist()
+
+
+def matrix_multiply(left: list[list[float]],
+                    right: list[list[float]]) -> list[list[float]]:
+    """Матричное произведение left @ right как обычный список списков."""
+    return (np.asarray(left) @ np.asarray(right)).tolist()
+
+
+def transpose_matrix(matrix: list[list[float]]) -> list[list[float]]:
+    """Транспонирует матрицу: строки становятся столбцами."""
+    return np.asarray(matrix).T.tolist()
+
+
+
 
 print(make_table(2, 3))
 print(rectangle([[1, 2, 3], [4, 5, 6], [7, 8, 9]], 0, 2, 1, 3))
 print(replace_rectangle([[1, 2, 3], [4, 5, 6], [7, 8, 9]], 1, 3, 1, 3, 0))
+print(matrix_vector_product([[2, 1], [0, 3]], [4, -1]))   # [7, -3]
+print(matrix_multiply([[1, 2], [3, 4]], [[5, 6], [7, 8]]))
+print(transpose_matrix([[1, 2, 3], [4, 5, 6]]))
