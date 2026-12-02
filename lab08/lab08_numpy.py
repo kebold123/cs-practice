@@ -34,6 +34,7 @@ temperatures = np.array([
     [10, 12, 15, 18],
 ])
 
+print("Третье задание: ")
 print("форма:", temperatures.shape)
 print("число измерений:", temperatures.ndim)
 print("число элементов:", temperatures.size)
@@ -43,6 +44,7 @@ print("последний столбец:", temperatures[:, -1])
 print("первые две строки без первого столбца:\n", temperatures[:2, 1:])
 print("центральный фрагмент 2x2:\n", temperatures[0:2, 1:3])
 print("форма центрального фрагмента:", temperatures[0:2, 1:3].shape)
+print()
 
 # Задание 4. Прямоугольные срезы
 
@@ -54,6 +56,7 @@ cols = matrix[:, :2]         # первые два столбца
 middle = matrix[1:4, 2:5]    # строки 1-3, столбцы 2-4
 corner = matrix[3:, 3:]      # правый нижний блок 2x2
 
+print("Четвертое задание: ")
 print("первые три строки:\n", first)
 print("последние две строки:\n", last)
 print("первые два столбца:\n", cols)
@@ -61,3 +64,49 @@ print("строки 1-3, столбцы 2-4:\n", middle)
 print("правый нижний блок 2x2:\n", corner)
 
 print(first.shape, last.shape, cols.shape, middle.shape, corner.shape)
+print()
+
+# Задание 5. Изменение массива с помощью срезов
+
+# Примеры из задания
+vector = np.array([10, 20, 30, 40, 50])
+vector[1:4] = 0
+
+small_matrix = np.arange(1, 10).reshape(3, 3)
+small_matrix[0, :] = -1
+small_matrix[1:, 1:] = 9
+
+changed_hours = hours.copy()
+changed_hours[2:5] = 99   # индексы 2, 3, 4 — правая граница не входит
+changed_hours[::2] = -1   # каждый второй, начиная с первого (индексы 0, 2, 4)
+
+print("Пятое задание: ")
+print("changed_hours:", changed_hours)
+print("hours:", hours)
+# .copy() нужна потому, что срез в NumPy не копирует данные,
+# а возвращает представление (view) того же буфера памяти.
+# Без .copy() присваивания по срезам изменили бы и исходный hours.
+
+changed_matrix = matrix.copy()
+changed_matrix[1, :] = 0           # вся вторая строка
+changed_matrix[:, -1] = -1         # последний столбец
+changed_matrix[1:4, 1:4] = 100     # центральный блок 3x3 (индексы 1-3)
+
+print("изменённая матрица:\n", changed_matrix)
+print("исходная матрица:\n", matrix)
+print()
+# Задание 6. Изменение формы
+
+numbers = np.arange(12)
+table = numbers.reshape(3, 4)
+transposed = table.T
+
+print("Шестое задание: ")
+print("numbers shape:", numbers.shape)
+print("table shape:", table.shape)
+print("transposed shape:", transposed.shape)
+print()
+
+# reshape(3, 4) работает, потому что 3 * 4 = 12 — столько элементов в numbers.
+# reshape(5, 3) вызовет ошибку: 5 * 3 = 15, а число элементов нельзя
+# ни создать, ни потерять, форма меняет только раскладку тех же данных.
