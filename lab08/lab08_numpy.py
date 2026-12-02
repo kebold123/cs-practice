@@ -50,11 +50,11 @@ print()
 
 matrix = np.arange(1, 26).reshape(5, 5)
 
-first = matrix[:3]           # первые три строки
-last = matrix[3:]            # последние две строки
-cols = matrix[:, :2]         # первые два столбца
-middle = matrix[1:4, 2:5]    # строки 1-3, столбцы 2-4
-corner = matrix[3:, 3:]      # правый нижний блок 2x2
+first = matrix[:3]           
+last = matrix[3:]           
+cols = matrix[:, :2]         
+middle = matrix[1:4, 2:5]    
+corner = matrix[3:, 3:]     
 
 print("Четвертое задание: ")
 print("первые три строки:\n", first)
@@ -77,8 +77,8 @@ small_matrix[0, :] = -1
 small_matrix[1:, 1:] = 9
 
 changed_hours = hours.copy()
-changed_hours[2:5] = 99   # индексы 2, 3, 4 — правая граница не входит
-changed_hours[::2] = -1   # каждый второй, начиная с первого (индексы 0, 2, 4)
+changed_hours[2:5] = 99   
+changed_hours[::2] = -1 
 
 print("Пятое задание: ")
 print("changed_hours:", changed_hours)
@@ -88,9 +88,9 @@ print("hours:", hours)
 # Без .copy() присваивания по срезам изменили бы и исходный hours.
 
 changed_matrix = matrix.copy()
-changed_matrix[1, :] = 0           # вся вторая строка
-changed_matrix[:, -1] = -1         # последний столбец
-changed_matrix[1:4, 1:4] = 100     # центральный блок 3x3 (индексы 1-3)
+changed_matrix[1, :] = 0           
+changed_matrix[:, -1] = -1         
+changed_matrix[1:4, 1:4] = 100     # центральный блок 3x3
 
 print("изменённая матрица:\n", changed_matrix)
 print("исходная матрица:\n", matrix)
