@@ -42,7 +42,17 @@ plt.close(fig)
 
 
 fig, ax = plt.subplots()
-ax.bar(genres.keys(), genres.values())
+
+names = list(genres.keys())
+sales = list(genres.values())
+
+for i in range(len(sales)):
+    for j in range(i + 1, len(sales)):
+        if sales[j] > sales[i]:
+            sales[i], sales[j] = sales[j], sales[i]
+            names[i], names[j] = names[j], names[i]
+
+ax.bar(names, sales)
 ax.set_title("Продажи по жанрам")
 ax.set_xlabel("Жанр")
 ax.set_ylabel("Продажи, млн копий")
