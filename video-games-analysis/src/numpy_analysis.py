@@ -17,8 +17,8 @@ values = np.array(values)
 table = np.array(table)
 
 print("Форма массива:", values.shape)
-print("Среднее:", values.mean())
-print("Максимум:", values.max())
+print(f"Среднее: {values.mean():.2f} млн копий")
+print(f"Максимум: {values.max():.2f} млн копий")
 
 above_average = values[values > values.mean()]
 print("Выше среднего:", len(above_average))
