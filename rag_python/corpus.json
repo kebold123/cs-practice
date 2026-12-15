@@ -1,33 +1,452 @@
-
 [
-  {
-    "id": "F01",
-    "text": "Python is an easy to learn, powerful programming language.",
-    "source": "Python 3.12 Tutorial, Introduction — https://docs.python.org/3.12/tutorial/"
-  },
-  {
-    "id": "F02",
-    "text": "Perhaps the most well-known statement type is the if statement.",
-    "source": "Python 3.12 Tutorial, 4.1. if Statements — https://docs.python.org/3.12/tutorial/controlflow.html"
-  },
-  {
-    "id": "F03",
-    "text": "The list data type has some more methods.",
-    "source": "Python 3.12 Tutorial, 5.1. More on Lists — https://docs.python.org/3.12/tutorial/datastructures.html"
-  },
-  {
-    "id": "F04",
-    "text": "The keyword def introduces a function definition.",
-    "source": "Python 3.12 Tutorial, 4.8. Defining Functions — https://docs.python.org/3.12/tutorial/controlflow.html"
-  },
-  {
-    "id": "F05",
-    "text": "Errors detected during execution are called exceptions.",
-    "source": "Python 3.12 Tutorial, 8.2. Exceptions — https://docs.python.org/3.12/tutorial/errors.html"
-  },
-  {
-    "id": "F06",
-    "text": "A class is a means of bundling data and functionality together",
-    "source": "Python 3.12 Tutorial, 9. Classes — https://docs.python.org/3.12/tutorial/classes.html"
-  }
+    {
+        "id": "py001",
+        "text": "Python is an interpreted, high-level programming language. In interactive use, expressions can be entered at the interpreter prompt and their results are displayed immediately. Python programs can also be saved in source files and executed by the interpreter. The interactive interpreter is useful for trying language features, testing small expressions, and exploring modules before adding code to a larger program.",
+        "source": "Python 3.12 Tutorial — An Informal Introduction: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py002",
+        "text": "Python uses indentation to mark the structure of compound statements. Unlike languages that rely mainly on braces or explicit block terminators, Python groups statements by their indentation level. Consistent indentation is therefore part of the program's syntax, not merely a formatting preference. Incorrect indentation can change the meaning of code or cause an IndentationError.",
+        "source": "Python 3.12 Tutorial — First Steps Towards Programming: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py003",
+        "text": "The interactive interpreter displays a primary prompt when it is ready for a new statement. When a compound statement is incomplete, it displays a continuation prompt and waits for the remaining lines. This makes it possible to enter multi-line constructs such as function definitions and conditional statements directly into the interpreter.",
+        "source": "Python 3.12 Tutorial — Using Python as a Calculator: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py004",
+        "text": "Python supports arithmetic operations including addition, subtraction, multiplication, division, and exponentiation. The division operator / produces a floating-point result, while // performs floor division and discards the fractional part toward negative infinity. The remainder operator % returns the remainder of a division operation.",
+        "source": "Python 3.12 Tutorial — Numbers: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py005",
+        "text": "The exponentiation operator ** raises a number to a power. Parentheses can be used to control the order in which arithmetic expressions are evaluated. As in mathematics, multiplication and division have higher precedence than addition and subtraction, while exponentiation has its own precedence rules.",
+        "source": "Python 3.12 Tutorial — Numbers: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py006",
+        "text": "Python has built-in numeric types such as integers and floating-point numbers. An integer represents a whole number, while a float represents a real-valued number using floating-point representation. Mixing numeric types in arithmetic can produce a result of a wider type, for example an operation involving an integer and a float commonly produces a float.",
+        "source": "Python 3.12 Tutorial — Numbers: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py007",
+        "text": "The built-in function type() can be used to inspect the type of an object. The function print() displays values as text, while input() reads a line of text entered by the user. The value returned by input() is a string, even when the entered characters look like a number.",
+        "source": "Python 3.12 Tutorial — Text: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py008",
+        "text": "Strings are sequences of characters and can be written using single or double quotation marks. Triple-quoted strings can span multiple lines. A backslash introduces escape sequences such as a newline, while a raw string literal treats backslashes as ordinary characters for many common purposes.",
+        "source": "Python 3.12 Tutorial — Text: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py009",
+        "text": "String literals can be concatenated with the + operator and repeated with the * operator. Adjacent string literals are combined automatically when they appear next to one another in source code. This feature can make long fixed strings easier to format across several lines.",
+        "source": "Python 3.12 Tutorial — Text: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py010",
+        "text": "Strings support indexing and slicing. Indexing retrieves one character by position, with the first character at index zero. Negative indices count from the end of the string. Slicing selects a range using a start position and an end position, where the end position is excluded from the result.",
+        "source": "Python 3.12 Tutorial — Text: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py011",
+        "text": "Python strings are immutable, meaning that an individual character cannot be replaced in place. Operations that appear to modify a string instead create a new string value. This property makes string behavior predictable when the same string object is referenced from multiple parts of a program.",
+        "source": "Python 3.12 Tutorial — Text: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py012",
+        "text": "The len() function returns the number of items in a sequence, including the number of characters in a string. It is commonly used to check a sequence's size before accessing elements or to control loops that depend on the length of the data.",
+        "source": "Python 3.12 Tutorial — Text: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py013",
+        "text": "Formatted string literals, often called f-strings, allow expressions to be embedded inside string text. An f-string is prefixed with the letter f and uses braces to mark expressions. The expressions are evaluated at runtime, which makes f-strings convenient for constructing messages that include variable values.",
+        "source": "Python 3.12 Tutorial — Formatted String Literals: https://docs.python.org/3.12/tutorial/inputoutput.html"
+    },
+    {
+        "id": "py014",
+        "text": "The str.format() method provides another way to insert values into strings. Replacement fields are written inside braces, and arguments supplied to format() fill those fields. Format specifications can control details such as alignment, width, precision, and numeric presentation.",
+        "source": "Python 3.12 Tutorial — The String format() Method: https://docs.python.org/3.12/tutorial/inputoutput.html"
+    },
+    {
+        "id": "py015",
+        "text": "The print() function writes text representations of objects to a text stream, usually the standard output. It can accept multiple values, which are separated by a configurable separator. Its ending string can also be changed, allowing output to continue on the same line rather than always ending with a newline.",
+        "source": "Python 3.12 Tutorial — Reading and Writing Files: https://docs.python.org/3.12/tutorial/inputoutput.html"
+    },
+    {
+        "id": "py016",
+        "text": "Lists are ordered, mutable sequences that can contain items of different types. A list is written using square brackets, with elements separated by commas. Because lists are mutable, elements can be replaced, appended, removed, or rearranged after the list has been created.",
+        "source": "Python 3.12 Tutorial — Lists: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py017",
+        "text": "List indexing and slicing work similarly to string indexing and slicing. An index selects one element, while a slice creates a new list containing a selected range. Since the end of a slice is excluded, a slice from position zero to position three contains at most the first three elements.",
+        "source": "Python 3.12 Tutorial — Lists: https://docs.python.org/3.12/tutorial/introduction.html"
+    },
+    {
+        "id": "py018",
+        "text": "The append() list method adds one item to the end of an existing list. The extend() method adds the elements from an iterable to the list. These methods modify the original list rather than returning a separate list containing the updated values.",
+        "source": "Python 3.12 Tutorial — Lists: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py019",
+        "text": "The insert() method places an item at a specified position in a list. The pop() method removes and returns an item, using the last item when no index is supplied. The remove() method deletes the first matching value. These operations are useful when a program needs to update a collection as it processes data.",
+        "source": "Python 3.12 Tutorial — More on Lists: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py020",
+        "text": "The sort() list method sorts the list in place, changing the existing object. The sorted() built-in function instead returns a new sorted list and leaves the original iterable unchanged. Choosing between them depends on whether the original order must be preserved elsewhere in the program.",
+        "source": "Python 3.12 Tutorial — More on Lists: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py021",
+        "text": "A list can be used as a stack by adding new items to the end and removing the most recently added item. This follows the last-in, first-out principle. The append() and pop() methods provide the basic operations for this pattern without requiring a separate stack type.",
+        "source": "Python 3.12 Tutorial — Using Lists as Stacks: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py022",
+        "text": "A queue follows the first-in, first-out principle: the earliest added item is the first one removed. Removing elements from the beginning of a list can be inefficient because the remaining elements need to shift. The collections.deque type is designed to support efficient additions and removals at both ends.",
+        "source": "Python 3.12 Tutorial — Using Lists as Queues: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py023",
+        "text": "List comprehensions provide a concise way to create a list from an iterable. They consist of an expression followed by one or more for clauses and optional if conditions. Each iteration evaluates the expression and adds its result to the new list, making transformations and filtering compact.",
+        "source": "Python 3.12 Tutorial — List Comprehensions: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py024",
+        "text": "A tuple is an ordered sequence that is commonly used to group several values. Tuples are immutable, so their element positions cannot be reassigned after creation. A tuple with multiple elements is typically written as comma-separated values, optionally enclosed in parentheses.",
+        "source": "Python 3.12 Tutorial — Tuples and Sequences: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py025",
+        "text": "A tuple containing a single item requires a trailing comma; parentheses alone do not make a value a tuple. Tuple unpacking assigns the elements of an iterable to multiple variables in one statement, provided that the number of targets matches the number of values.",
+        "source": "Python 3.12 Tutorial — Tuples and Sequences: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py026",
+        "text": "A set is an unordered collection of distinct hashable objects. Duplicate values are removed when values are added to a set. Sets support mathematical operations such as union, intersection, difference, and symmetric difference, which are useful for comparing groups of values.",
+        "source": "Python 3.12 Tutorial — Sets: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py027",
+        "text": "A dictionary stores associations between keys and values. Keys must be unique and hashable, while values can be objects of many different types. A dictionary is useful when data is more naturally accessed by a meaningful key than by a numeric position.",
+        "source": "Python 3.12 Tutorial — Dictionaries: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py028",
+        "text": "Dictionary values can be accessed by using their keys in square brackets. Assigning to an existing key replaces its value, while assigning to a new key adds a new entry. Attempting to access a missing key with square brackets raises a KeyError.",
+        "source": "Python 3.12 Tutorial — Dictionaries: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py029",
+        "text": "The dict.get() method retrieves a value for a key and can return a default value when the key is absent. This avoids a KeyError for missing keys. It is useful when a dictionary may not contain every key that a program expects to encounter.",
+        "source": "Python 3.12 Tutorial — Dictionaries: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py030",
+        "text": "The items() dictionary method provides key-value pairs, while keys() and values() provide views of keys and values. These views can be iterated over and reflect changes to the underlying dictionary. They are useful for processing dictionary contents without manually collecting separate lists.",
+        "source": "Python 3.12 Tutorial — Dictionaries: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py031",
+        "text": "The if statement executes a block only when its condition evaluates to true. The elif clause tests another condition when earlier conditions were false, and else provides a fallback block when none of the preceding conditions matched. A chain of these clauses selects one branch of execution.",
+        "source": "Python 3.12 Tutorial — if Statements: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py032",
+        "text": "The for statement iterates over the items of an iterable, such as a list, string, or range. On each iteration, the loop variable is assigned the next item and the loop body runs. Python's for loop is designed for iterating over collections rather than requiring a manually managed index in every case.",
+        "source": "Python 3.12 Tutorial — for Statements: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py033",
+        "text": "The range() function generates an arithmetic progression of integers. It is often used when a loop needs to repeat a fixed number of times or when numeric indices are required. The stop value is excluded, and an optional start and step control where the sequence begins and how it changes.",
+        "source": "Python 3.12 Tutorial — The range() Function: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py034",
+        "text": "The break statement terminates the nearest enclosing loop immediately. The continue statement skips the remainder of the current iteration and proceeds to the next iteration. These statements alter normal loop flow and should be used when they make the loop's intent clearer.",
+        "source": "Python 3.12 Tutorial — break and continue Statements: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py035",
+        "text": "A loop can have an else clause that runs when the loop finishes normally, rather than when it is terminated by break. This behavior is useful in searches: the loop can stop when it finds a target, while the else clause can handle the case where no target was found.",
+        "source": "Python 3.12 Tutorial — Loop Statements: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py036",
+        "text": "The pass statement performs no operation. It can be used where Python syntax requires a statement but the programmer has not yet written the intended behavior. For example, pass can serve as a temporary body for a function, class, conditional branch, or loop.",
+        "source": "Python 3.12 Tutorial — pass Statements: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py037",
+        "text": "A function is defined with the def keyword, followed by its name and a parenthesized parameter list. The function body is an indented block. A function can be called by writing its name followed by parentheses containing the arguments to pass to it.",
+        "source": "Python 3.12 Tutorial — Defining Functions: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py038",
+        "text": "The return statement ends a function call and sends a value back to the caller. If execution reaches the end of a function without encountering return, the function returns None. A function may use return without an explicit value when it only needs to stop execution.",
+        "source": "Python 3.12 Tutorial — Defining Functions: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py039",
+        "text": "Function parameters can have default values. When a caller omits an argument for such a parameter, the default is used. Parameters with default values must follow parameters without defaults in the function definition, allowing calls to omit only the trailing optional arguments.",
+        "source": "Python 3.12 Tutorial — Default Argument Values: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py040",
+        "text": "A function can accept a variable number of positional arguments by using a parameter prefixed with an asterisk. The collected arguments are available inside the function as a tuple. This is useful when a function should process an arbitrary number of supplied values.",
+        "source": "Python 3.12 Tutorial — Arbitrary Argument Lists: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py041",
+        "text": "Keyword arguments associate values with parameter names in a function call. They can make calls easier to read when a function has several parameters. A function definition can also collect additional keyword arguments into a dictionary using a parameter prefixed with two asterisks.",
+        "source": "Python 3.12 Tutorial — Keyword Arguments: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py042",
+        "text": "Lambda expressions create small anonymous functions consisting of a single expression. They can be used wherever a function object is required, but they are limited to one expression and cannot contain ordinary statements. A named def function is often clearer when the operation is more involved.",
+        "source": "Python 3.12 Tutorial — Lambda Expressions: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py043",
+        "text": "A docstring is a string literal placed as the first statement in a function, class, or module. It documents the purpose and behavior of that object. Documentation tools can extract docstrings, and programmers can inspect them while using the code.",
+        "source": "Python 3.12 Tutorial — Documentation Strings: https://docs.python.org/3.12/tutorial/controlflow.html"
+    },
+    {
+        "id": "py044",
+        "text": "A module is a file containing Python definitions and statements. Definitions in a module can be made available to another module using import. Organizing code into modules helps separate responsibilities and allows useful functions and classes to be reused across programs.",
+        "source": "Python 3.12 Tutorial — Modules: https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+        "id": "py045",
+        "text": "An import statement loads a module and makes its names accessible according to the import form used. The form import module_name binds the module name, while from module_name import name brings a selected name into the current namespace. Importing a module generally executes its top-level statements once per interpreter session.",
+        "source": "Python 3.12 Tutorial — More on Modules: https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+        "id": "py046",
+        "text": "When a module is run as the main program, its __name__ variable is set to '__main__'. When it is imported by another module, __name__ is set to the module's name. Testing this variable allows a file to provide reusable definitions while keeping program-startup code separate.",
+        "source": "Python 3.12 Tutorial — Executing Modules as Scripts: https://docs.python.org/3.12/tutorial/modules.html"
+    },
+    {
+        "id": "py047",
+        "text": "Exceptions are runtime events that interrupt the normal flow of a program when an error or unusual condition occurs. Python reports an unhandled exception with a traceback that identifies the sequence of calls leading to the failure. The exception type and message help locate the problem.",
+        "source": "Python 3.12 Tutorial — Errors and Exceptions: https://docs.python.org/3.12/tutorial/errors.html"
+    },
+    {
+        "id": "py048",
+        "text": "A try statement can contain an except clause that handles a matching exception. If an exception occurs in the try block, Python looks for an appropriate handler. If no matching handler exists, the exception continues outward and may terminate the program if it remains unhandled.",
+        "source": "Python 3.12 Tutorial — Handling Exceptions: https://docs.python.org/3.12/tutorial/errors.html"
+    },
+    {
+        "id": "py049",
+        "text": "An except clause can name a particular exception type, allowing a program to handle expected failures without catching unrelated errors. A handler can also bind the exception object to a variable for inspection. Handling only exceptions that the program can meaningfully recover from makes errors easier to diagnose.",
+        "source": "Python 3.12 Tutorial — Handling Exceptions: https://docs.python.org/3.12/tutorial/errors.html"
+    },
+    {
+        "id": "py050",
+        "text": "The else clause of a try statement runs when the try block completes without raising an exception. Code that is not part of the operation being protected should often be placed in else, so that exceptions from that later code are not accidentally treated as failures of the original operation.",
+        "source": "Python 3.12 Tutorial — Handling Exceptions: https://docs.python.org/3.12/tutorial/errors.html"
+    },
+    {
+        "id": "py051",
+        "text": "The finally clause runs whether or not an exception occurred. It is commonly used for cleanup actions that must happen in either case, such as releasing a resource or restoring a state. A finally block is executed before control leaves the try statement.",
+        "source": "Python 3.12 Tutorial — Defining Clean-up Actions: https://docs.python.org/3.12/tutorial/errors.html"
+    },
+    {
+        "id": "py052",
+        "text": "The raise statement explicitly signals an exception. It can be used to report that a function received invalid input or reached a state it cannot handle. Raising an exception transfers control to the nearest matching handler, or propagates outward when no handler is found.",
+        "source": "Python 3.12 Tutorial — Raising Exceptions: https://docs.python.org/3.12/tutorial/errors.html"
+    },
+    {
+        "id": "py053",
+        "text": "Files can be opened with the built-in open() function, which returns a file object. The mode argument determines whether the file is opened for reading, writing, appending, or another supported operation. Text mode is the default, while binary mode is used for data that should not be decoded as text.",
+        "source": "Python 3.12 Tutorial — Reading and Writing Files: https://docs.python.org/3.12/tutorial/inputoutput.html"
+    },
+    {
+        "id": "py054",
+        "text": "The with statement is commonly used when working with files. It ensures that the file is properly closed after the indented block finishes, including when an exception occurs. This avoids relying on the programmer to remember a separate close() call on every possible execution path.",
+        "source": "Python 3.12 Tutorial — Reading and Writing Files: https://docs.python.org/3.12/tutorial/inputoutput.html"
+    },
+    {
+        "id": "py055",
+        "text": "The read() method reads data from a file object. With no size argument it reads the remaining contents, while a size argument limits how much is read. The readline() method reads one line, and iterating over a text file processes it line by line without first loading the entire file into memory.",
+        "source": "Python 3.12 Tutorial — Methods of File Objects: https://docs.python.org/3.12/tutorial/inputoutput.html"
+    },
+    {
+        "id": "py056",
+        "text": "The write() method writes a string to a text file and returns the number of characters written. It does not automatically add a newline, so a newline character must be included when separate lines are desired. The file should be opened in a mode that permits writing.",
+        "source": "Python 3.12 Tutorial — Methods of File Objects: https://docs.python.org/3.12/tutorial/inputoutput.html"
+    },
+    {
+        "id": "py057",
+        "text": "Text files use an encoding to convert between characters and bytes. The encoding argument to open() specifies how text is decoded when reading and encoded when writing. Explicitly selecting UTF-8 is a common way to make text-file behavior predictable across systems.",
+        "source": "Python 3.12 Tutorial — Reading and Writing Files: https://docs.python.org/3.12/tutorial/inputoutput.html"
+    },
+    {
+        "id": "py058",
+        "text": "The json module provides functions for converting between Python objects and JSON text. json.dump() writes a Python object to a file-like object, while json.load() reads JSON data from a file-like object and reconstructs the corresponding Python values. These functions are useful for storing structured data between program runs.",
+        "source": "Python 3.12 Library Reference — json: https://docs.python.org/3.12/library/json.html"
+    },
+    {
+        "id": "py059",
+        "text": "The json.dumps() function serializes a Python object into a JSON-formatted string, while json.loads() parses a JSON string and returns the corresponding Python object. The distinction between dump and dumps, and between load and loads, is whether the operation works with a file-like object or a string.",
+        "source": "Python 3.12 Library Reference — json: https://docs.python.org/3.12/library/json.html"
+    },
+    {
+        "id": "py060",
+        "text": "Classes combine data and behavior into user-defined object types. A class definition creates a new class object, and instances of that class can store their own state. Methods are functions defined in the class body and are typically called through an instance.",
+        "source": "Python 3.12 Tutorial — Classes: https://docs.python.org/3.12/tutorial/classes.html"
+    },
+    {
+        "id": "py061",
+        "text": "The __init__() method is an initializer that runs when a new instance is created. It commonly assigns initial attributes to the instance. Its first parameter is conventionally named self and refers to the instance being initialized; Python supplies that instance when the method is called through it.",
+        "source": "Python 3.12 Tutorial — A First Look at Classes: https://docs.python.org/3.12/tutorial/classes.html"
+    },
+    {
+        "id": "py062",
+        "text": "Instance variables store data that belongs to a particular object, so different instances can hold different values. Class variables are defined at the class level and are shared through the class unless an instance attribute with the same name overrides access. Mutable class variables require care because changes may be visible through multiple instances.",
+        "source": "Python 3.12 Tutorial — Class and Instance Variables: https://docs.python.org/3.12/tutorial/classes.html"
+    },
+    {
+        "id": "py063",
+        "text": "Inheritance allows a new class to be based on an existing class. The new class can reuse methods and attributes from its base class and can define additional behavior or override inherited methods. Inheritance is useful when a genuine relationship exists between the general type and its more specialized forms.",
+        "source": "Python 3.12 Tutorial — Inheritance: https://docs.python.org/3.12/tutorial/classes.html"
+    },
+    {
+        "id": "py064",
+        "text": "A derived class can override a method defined in its base class by defining a method with the same name. The built-in super() function provides a way to call methods from a parent class according to Python's method resolution order. This can help extend inherited behavior instead of replacing it completely.",
+        "source": "Python 3.12 Tutorial — Inheritance: https://docs.python.org/3.12/tutorial/classes.html"
+    },
+    {
+        "id": "py065",
+        "text": "An iterator is an object that produces values one at a time. The iter() function obtains an iterator from an iterable, and next() requests its next value. When no values remain, the iterator signals completion by raising StopIteration. A for loop handles this protocol automatically.",
+        "source": "Python 3.12 Tutorial — Iterators: https://docs.python.org/3.12/tutorial/classes.html"
+    },
+    {
+        "id": "py066",
+        "text": "A generator is a convenient way to create an iterator. A function containing yield produces a generator object when called, and each next request runs the function until the next yield. The function's local state is retained between yielded values, allowing sequences to be produced lazily.",
+        "source": "Python 3.12 Tutorial — Generators: https://docs.python.org/3.12/tutorial/classes.html"
+    },
+    {
+        "id": "py067",
+        "text": "Generator expressions resemble list comprehensions but use parentheses and produce values lazily. They do not build the complete result list immediately, which can reduce memory use when processing a large sequence. Values are calculated as the generator is iterated.",
+        "source": "Python 3.12 Tutorial — Generator Expressions: https://docs.python.org/3.12/tutorial/classes.html"
+    },
+    {
+        "id": "py068",
+        "text": "The enumerate() function pairs each item from an iterable with a counter. It is useful when a loop needs both the current value and its position. The optional start argument changes the initial counter, while the default counter begins at zero.",
+        "source": "Python 3.12 Library Reference — enumerate(): https://docs.python.org/3.12/library/functions.html"
+    },
+    {
+        "id": "py069",
+        "text": "The zip() function combines items from multiple iterables into tuples, taking one item from each iterable at each step. By default, iteration stops when the shortest input is exhausted. This is useful for processing corresponding elements from several sequences together.",
+        "source": "Python 3.12 Library Reference — zip(): https://docs.python.org/3.12/library/functions.html"
+    },
+    {
+        "id": "py070",
+        "text": "The any() function returns true if at least one item in an iterable is true, and false otherwise. The all() function returns true only if every item is true; it also returns true for an empty iterable. Both functions can make checks over collections concise.",
+        "source": "Python 3.12 Library Reference — any() and all(): https://docs.python.org/3.12/library/functions.html"
+    },
+    {
+        "id": "py071",
+        "text": "The sorted() function returns a new list containing the sorted items from an iterable. It accepts a key function that calculates a comparison value for each item and a reverse flag that requests descending order. The original iterable is not modified by sorted().",
+        "source": "Python 3.12 Library Reference — sorted(): https://docs.python.org/3.12/library/functions.html"
+    },
+    {
+        "id": "py072",
+        "text": "The map() function applies a function to each item from one or more iterables and returns an iterator of results. The filter() function returns an iterator containing items for which a predicate is true. Both are lazy, so their results are produced as they are consumed.",
+        "source": "Python 3.12 Library Reference — map() and filter(): https://docs.python.org/3.12/library/functions.html"
+    },
+    {
+        "id": "py073",
+        "text": "The pathlib module provides object-oriented paths for working with filesystem locations. A Path object represents a path and offers methods for checking existence, joining path components, reading text, and other common operations. Path objects help avoid manually manipulating path strings.",
+        "source": "Python 3.12 Library Reference — pathlib: https://docs.python.org/3.12/library/pathlib.html"
+    },
+    {
+        "id": "py074",
+        "text": "A relative path is interpreted from the program's current working directory, whereas an absolute path identifies a location from the filesystem root or drive. The current working directory is not necessarily the directory containing the Python source file. Programs that depend on file locations should account for this distinction.",
+        "source": "Python 3.12 Library Reference — pathlib: https://docs.python.org/3.12/library/pathlib.html"
+    },
+    {
+        "id": "py075",
+        "text": "The os module provides interfaces to operating-system functionality, including environment variables and filesystem operations. os.getenv() retrieves the value of an environment variable and can return a default when it is not defined. Environment variables are often used to configure programs without hard-coding machine-specific settings.",
+        "source": "Python 3.12 Library Reference — os: https://docs.python.org/3.12/library/os.html"
+    },
+    {
+        "id": "py076",
+        "text": "The datetime module supplies classes for working with dates and times. A date represents a calendar date, while datetime combines date and time information. These types support comparisons and arithmetic, helping programs represent time-related information more reliably than manually formatted strings.",
+        "source": "Python 3.12 Library Reference — datetime: https://docs.python.org/3.12/library/datetime.html"
+    },
+    {
+        "id": "py077",
+        "text": "The random module provides functions for generating pseudo-random values and making random selections. Pseudo-random values are produced by an algorithm and can be reproducible when the generator is initialized with a known seed. The module is appropriate for simulations and games, but not for security-sensitive secrets.",
+        "source": "Python 3.12 Library Reference — random: https://docs.python.org/3.12/library/random.html"
+    },
+    {
+        "id": "py078",
+        "text": "The math module provides mathematical functions and constants such as square root, trigonometric functions, logarithms, and pi. These operations are separate from basic arithmetic operators and are accessed through the imported math module, for example by using a qualified name such as math.sqrt().",
+        "source": "Python 3.12 Library Reference — math: https://docs.python.org/3.12/library/math.html"
+    },
+    {
+        "id": "py079",
+        "text": "The statistics module contains functions for calculating common statistical measures from numeric data. It includes operations such as mean, median, and mode. These functions provide basic descriptive statistics without requiring a separate third-party package.",
+        "source": "Python 3.12 Library Reference — statistics: https://docs.python.org/3.12/library/statistics.html"
+    },
+    {
+        "id": "py080",
+        "text": "The unittest framework supports automated tests organized into test cases. Tests are commonly written as methods whose names begin with test, and assertions check whether actual results match expected results. Automated tests help detect regressions when code is changed.",
+        "source": "Python 3.12 Library Reference — unittest: https://docs.python.org/3.12/library/unittest.html"
+    },
+    {
+        "id": "py081",
+        "text": "The assert statement checks whether a condition is true. If the condition is false, Python raises AssertionError, optionally including a supplied message. Assertions are useful for internal assumptions during development, but they should not be used as the sole mechanism for validating untrusted input because optimization can disable them.",
+        "source": "Python 3.12 Tutorial — Errors and Exceptions: https://docs.python.org/3.12/tutorial/errors.html"
+    },
+    {
+        "id": "py082",
+        "text": "Python compares objects using comparison operators such as ==, !=, <, <=, >, and >=. Comparisons produce Boolean values, True or False. Chained comparisons can express relationships such as a value lying between two bounds, and are evaluated in a way that avoids repeating the middle expression.",
+        "source": "Python 3.12 Tutorial — Comparisons: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py083",
+        "text": "Boolean operations include and, or, and not. The operators and and or use short-circuit evaluation: the second operand is evaluated only when its value is needed to determine the result. This behavior is useful for combining conditions safely, such as checking that a value exists before accessing one of its properties.",
+        "source": "Python 3.12 Tutorial — Boolean Operations: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py084",
+        "text": "Membership operators in and not in test whether a value is present in a sequence or collection. They can be used with strings, lists, tuples, sets, and dictionaries. For dictionaries, membership tests whether a key exists, not whether a value appears among the dictionary's values.",
+        "source": "Python 3.12 Tutorial — Comparisons: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py085",
+        "text": "The del statement removes an item from a list by index, removes a slice, or deletes a variable binding. When used with a list, later elements shift to fill the gap. Deleting a name removes that binding from the current namespace, but does not necessarily destroy the referenced object if other references remain.",
+        "source": "Python 3.12 Tutorial — More on Lists: https://docs.python.org/3.12/tutorial/datastructures.html"
+    },
+    {
+        "id": "py086",
+        "text": "The min() and max() built-in functions return the smallest or largest item from an iterable, or compare the positional arguments supplied to them. They can accept a key function to determine the comparison value. These functions are useful for finding extremes without writing a manual loop.",
+        "source": "Python 3.12 Library Reference — min() and max(): https://docs.python.org/3.12/library/functions.html"
+    },
+    {
+        "id": "py087",
+        "text": "The sum() function adds the items of an iterable from left to right and returns the total. It is intended primarily for numeric values and accepts an optional starting value. For more complex aggregation, a loop or a specialized function may communicate the operation more clearly.",
+        "source": "Python 3.12 Library Reference — sum(): https://docs.python.org/3.12/library/functions.html"
+    },
+    {
+        "id": "py088",
+        "text": "The isinstance() function checks whether an object is an instance of a specified class or of one of its subclasses. It is often preferable to comparing type names directly because it respects inheritance. It can also check against a tuple of types.",
+        "source": "Python 3.12 Library Reference — isinstance(): https://docs.python.org/3.12/library/functions.html"
+    },
+    {
+        "id": "py089",
+        "text": "The built-in open() function accepts a file path and a mode string. Common modes include r for reading, w for writing with truncation or creation, and a for appending. Adding b selects binary mode, while adding + enables both reading and writing. Selecting the correct mode is important to avoid accidentally replacing existing content.",
+        "source": "Python 3.12 Library Reference — open(): https://docs.python.org/3.12/library/functions.html"
+    },
+    {
+        "id": "py090",
+        "text": "Python's standard library includes modules for common tasks, so many programs can be written without installing external packages. The library covers areas such as file handling, mathematics, dates, data formats, testing, and operating-system interaction. Choosing a standard-library solution can reduce dependencies and simplify setup.",
+        "source": "Python 3.12 Tutorial — Brief Tour of the Standard Library: https://docs.python.org/3.12/tutorial/stdlib.html"
+    }
 ]
