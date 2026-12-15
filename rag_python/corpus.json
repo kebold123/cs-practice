@@ -1,0 +1,33 @@
+
+[
+  {
+    "id": "F01",
+    "text": "Python is an easy to learn, powerful programming language.",
+    "source": "Python 3.12 Tutorial, Introduction — https://docs.python.org/3.12/tutorial/"
+  },
+  {
+    "id": "F02",
+    "text": "Perhaps the most well-known statement type is the if statement.",
+    "source": "Python 3.12 Tutorial, 4.1. if Statements — https://docs.python.org/3.12/tutorial/controlflow.html"
+  },
+  {
+    "id": "F03",
+    "text": "The list data type has some more methods.",
+    "source": "Python 3.12 Tutorial, 5.1. More on Lists — https://docs.python.org/3.12/tutorial/datastructures.html"
+  },
+  {
+    "id": "F04",
+    "text": "The keyword def introduces a function definition.",
+    "source": "Python 3.12 Tutorial, 4.8. Defining Functions — https://docs.python.org/3.12/tutorial/controlflow.html"
+  },
+  {
+    "id": "F05",
+    "text": "Errors detected during execution are called exceptions.",
+    "source": "Python 3.12 Tutorial, 8.2. Exceptions — https://docs.python.org/3.12/tutorial/errors.html"
+  },
+  {
+    "id": "F06",
+    "text": "A class is a means of bundling data and functionality together.",
+    "source": "Python 3.12 Tutorial, 9. Classes — https://docs.python.org/3.12/tutorial/classes.html"
+  }
+]
