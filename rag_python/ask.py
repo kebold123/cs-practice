@@ -1,5 +1,6 @@
 import json
 import os
+
 import numpy as np
 from openai import OpenAI
 from dotenv import load_dotenv
@@ -7,17 +8,28 @@ from dotenv import load_dotenv
 load_dotenv()
 
 api_key = os.getenv("LLM_API_KEY")
-base_url = os.getenv("LLM_BASE_URL")
+
+embedding_base_url = os.getenv("EMBEDDING_BASE_URL")
 embedding_model = os.getenv("EMBEDDING_MODEL")
-llm_model = os.getenv("LLM_MODEL")
 query_prefix = os.getenv("QUERY_PREFIX", "")
 
-if not api_key or not base_url or not embedding_model or not llm_model:
-    raise ValueError("Не заполнены настройки API в файле .env")
+llm_base_url = os.getenv("LLM_BASE_URL")
+llm_model = os.getenv("LLM_MODEL")
 
-client = OpenAI(
+if not api_key or not embedding_base_url or not embedding_model:
+    raise ValueError("Не заполнены настройки API эмбеддингов в .env")
+
+if not llm_base_url or not llm_model:
+    raise ValueError("Не заполнены настройки LLM в .env")
+
+embedding_client = OpenAI(
     api_key=api_key,
-    base_url=base_url
+    base_url=embedding_base_url
+)
+
+llm_client = OpenAI(
+    api_key=api_key,
+    base_url=llm_base_url
 )
 
 with open("index.json", "r", encoding="utf-8") as file:
@@ -31,7 +43,7 @@ def cosine_similarity(vector1, vector2):
 
 
 def get_embedding(text):
-    response = client.embeddings.create(
+    response = embedding_client.embeddings.create(
         model=embedding_model,
         input=query_prefix + text
     )
@@ -53,7 +65,12 @@ for record in records:
 
     results.append((score, record))
 
-results.sort(key=lambda item: item[0], reverse=True)
+
+def get_score(item):
+    return item[0]
+
+
+results.sort(key=get_score, reverse=True)
 
 top_results = results[:3]
 
@@ -65,15 +82,14 @@ for score, record in top_results:
     print("Источник:", record["source"])
     print("Текст:", record["text"])
 
+
 instructions = """
 Отвечай на вопрос пользователя понятно и точно.
-
 Если предоставлены материалы, используй их как основной источник.
 Подтверждай выводы ссылками на ID соответствующих фрагментов.
 Если информации в материалах недостаточно, прямо сообщи об этом.
 Не придумывай факты и не приписывай источникам сведения,
 которых в них нет.
-
 Если материалы не предоставлены, отвечай на основе своих знаний.
 """
 
@@ -96,7 +112,7 @@ print("ЗАПРОС С RAG")
 print("=" * 50)
 print(rag_input)
 
-rag_response = client.responses.create(
+rag_response = llm_client.responses.create(
     model=llm_model,
     instructions=instructions,
     input=rag_input
@@ -105,12 +121,13 @@ rag_response = client.responses.create(
 print("\nОТВЕТ С RAG:")
 print(rag_response.output_text)
 
+
 print("\n" + "=" * 50)
 print("ЗАПРОС БЕЗ RAG")
 print("=" * 50)
 print("Вопрос пользователя:", question)
 
-normal_response = client.responses.create(
+normal_response = llm_client.responses.create(
     model=llm_model,
     instructions=instructions,
     input=question
